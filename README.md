@@ -1,6 +1,6 @@
 # مكتبة scipy للغة APL
 
-كلمات عربية للغة APL تلف scipy, scipy.cluster, scipy.cluster.hierarchy, scipy.cluster.vq, scipy.constants, scipy.constants.codata, scipy.datasets, scipy.differentiate, scipy.fft, scipy.fftpack, scipy.fftpack.convolve, scipy.integrate, scipy.integrate.lsoda, scipy.interpolate, scipy.interpolate.dfitpack, scipy.io, scipy.io.arff, scipy.io.matlab, scipy.io.mmio, scipy.io.wavfile, scipy.linalg, scipy.linalg.blas, scipy.linalg.decomp_schur, scipy.linalg.interpolative, scipy.linalg.lapack, scipy.ndimage, scipy.odr, scipy.optimize, scipy.optimize.elementwise, scipy.optimize.lbfgsb, scipy.optimize.linesearch, scipy.optimize.slsqp, scipy.signal, scipy.signal.windows, scipy.sparse, scipy.sparse.csgraph, scipy.sparse.linalg, scipy.sparse.linalg.dsolve, scipy.sparse.linalg.eigen, scipy.sparse.linalg.isolve, scipy.spatial, scipy.spatial.distance, scipy.spatial.transform, scipy.special, scipy.special.cython_special, scipy.special.specfun, scipy.stats, scipy.stats.contingency, scipy.stats.distributions, scipy.stats.mstats, scipy.stats.qmc, scipy.stats.sampling, scipy.version.
+كلمات عربية للغة APL تلف scipy.
 
 ## التثبيت
 
@@ -16,10 +16,10 @@
 
 ## الاستخدام
 
-المكتبة بتلف حزمة Python اسمها scipy، scipy.cluster، scipy.cluster.hierarchy، scipy.cluster.vq، scipy.constants، scipy.constants.codata، scipy.datasets، scipy.differentiate، scipy.fft، scipy.fftpack، scipy.fftpack.convolve، scipy.integrate، scipy.integrate.lsoda، scipy.interpolate، scipy.interpolate.dfitpack، scipy.io، scipy.io.arff، scipy.io.matlab، scipy.io.mmio، scipy.io.wavfile، scipy.linalg، scipy.linalg.blas، scipy.linalg.decomp_schur، scipy.linalg.interpolative، scipy.linalg.lapack، scipy.ndimage، scipy.odr، scipy.optimize، scipy.optimize.elementwise، scipy.optimize.lbfgsb، scipy.optimize.linesearch، scipy.optimize.slsqp، scipy.signal، scipy.signal.windows، scipy.sparse، scipy.sparse.csgraph، scipy.sparse.linalg، scipy.sparse.linalg.dsolve، scipy.sparse.linalg.eigen، scipy.sparse.linalg.isolve، scipy.spatial، scipy.spatial.distance، scipy.spatial.transform، scipy.special، scipy.special.cython_special، scipy.special.specfun، scipy.stats، scipy.stats.contingency، scipy.stats.distributions، scipy.stats.mstats، scipy.stats.qmc، scipy.stats.sampling، scipy.version، فلازم تكون متسطبة:
+المكتبة بتلف حزمة Python اسمها scipy، فلازم تكون متسطبة:
 
 ```
-pip install scipy scipy.cluster scipy.cluster.hierarchy scipy.cluster.vq scipy.constants scipy.constants.codata scipy.datasets scipy.differentiate scipy.fft scipy.fftpack scipy.fftpack.convolve scipy.integrate scipy.integrate.lsoda scipy.interpolate scipy.interpolate.dfitpack scipy.io scipy.io.arff scipy.io.matlab scipy.io.mmio scipy.io.wavfile scipy.linalg scipy.linalg.blas scipy.linalg.decomp_schur scipy.linalg.interpolative scipy.linalg.lapack scipy.ndimage scipy.odr scipy.optimize scipy.optimize.elementwise scipy.optimize.lbfgsb scipy.optimize.linesearch scipy.optimize.slsqp scipy.signal scipy.signal.windows scipy.sparse scipy.sparse.csgraph scipy.sparse.linalg scipy.sparse.linalg.dsolve scipy.sparse.linalg.eigen scipy.sparse.linalg.isolve scipy.spatial scipy.spatial.distance scipy.spatial.transform scipy.special scipy.special.cython_special scipy.special.specfun scipy.stats scipy.stats.contingency scipy.stats.distributions scipy.stats.mstats scipy.stats.qmc scipy.stats.sampling scipy.version
+pip install scipy
 ```
 
 ## الكلمات اللي بتضيفها
@@ -3826,4 +3826,4 @@ pip install scipy scipy.cluster scipy.cluster.hierarchy scipy.cluster.vq scipy.c
 
 كود الربط والكلمات العربية هنا ملك APL ومترخّص PSF-2.0، زي APL وبايثون.
 
-المكتبة بتستدعي scipy، scipy.cluster، scipy.cluster.hierarchy، scipy.cluster.vq، scipy.constants، scipy.constants.codata، scipy.datasets، scipy.differentiate، scipy.fft، scipy.fftpack، scipy.fftpack.convolve، scipy.integrate، scipy.integrate.lsoda، scipy.interpolate، scipy.interpolate.dfitpack، scipy.io، scipy.io.arff، scipy.io.matlab، scipy.io.mmio، scipy.io.wavfile، scipy.linalg، scipy.linalg.blas، scipy.linalg.decomp_schur، scipy.linalg.interpolative، scipy.linalg.lapack، scipy.ndimage، scipy.odr، scipy.optimize، scipy.optimize.elementwise، scipy.optimize.lbfgsb، scipy.optimize.linesearch، scipy.optimize.slsqp، scipy.signal، scipy.signal.windows، scipy.sparse، scipy.sparse.csgraph، scipy.sparse.linalg، scipy.sparse.linalg.dsolve، scipy.sparse.linalg.eigen، scipy.sparse.linalg.isolve، scipy.spatial، scipy.spatial.distance، scipy.spatial.transform، scipy.special، scipy.special.cython_special، scipy.special.specfun، scipy.stats، scipy.stats.contingency، scipy.stats.distributions، scipy.stats.mstats، scipy.stats.qmc، scipy.stats.sampling، scipy.version، والحقوق هناك لأصحابها وبرخصتهم الأصلية. الملف ده مجرد واجهة عربية حواليها.
+المكتبة بتستدعي scipy، والحقوق هناك لأصحابها وبرخصتهم الأصلية. الملف ده مجرد واجهة عربية حواليها.
